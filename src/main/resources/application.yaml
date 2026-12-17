@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: library
+  datasource:
+    password: ${DB_PASSWORD}
+    username: ${DB_USER}
+    url: ${DB_URL}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
