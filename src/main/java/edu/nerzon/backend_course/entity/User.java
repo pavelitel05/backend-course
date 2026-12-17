@@ -1,5 +1,6 @@
 package edu.nerzon.backend_course.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -26,4 +27,11 @@ public class User {
 
     @Column(name = "registered_at")
     private LocalDateTime registeredAt;
+
+    @Enumerated(EnumType.STRING)
+    private Role role;
+
+    @JsonIgnore
+    @Column(name = "password", nullable = false)
+    private String password;
 }
