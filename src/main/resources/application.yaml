@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: debugging-demo
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.nerzon: DEBUG
